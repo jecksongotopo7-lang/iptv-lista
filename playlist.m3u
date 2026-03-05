@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1,MovieZona 1
+#EXTINF:-1 tvg-id="movie1" group-title="Películas",MovieZona 1
 https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4140PxW4x0yhsIfQXzuxVaD0lDE2Aw8nF7DAg7I4LN0W1U/ts
-#EXTINF:-1,MovieZona 2
+#EXTINF:-1 tvg-id="movie2" group-title="Películas",MovieZona 2
 https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4145s6cjmBxPajIvKoT1jX_OhXRNC38e_hQj8HCeozTbST/ts
