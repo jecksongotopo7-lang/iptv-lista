@@ -1,5 +1,140 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="movie1" group-title="Películas",MovieZona 1
-https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4140PxW4x0yhsIfQXzuxVaD0lDE2Aw8nF7DAg7I4LN0W1U/ts
-#EXTINF:-1 tvg-id="movie2" group-title="Películas",MovieZona 2
+
+#EXTINF:-1 group-title="TV",Reforma TV
+https://5bf8041cb3fed.streamlock.net:443/ReformaTV/ReformaTV/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 group-title="TV",Canal 2
+http://45.173.198.59:8080/hls/nginx3.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 group-title="TV",Canal 3
+https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 group-title="TV",Chivacoa TV
+https://live20.bozztv.com/akamaissh101/ssh101/1234chivacoa/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 group-title="TV",Grande TV
+https://live20.bozztv.com/akamaissh101/ssh101/grandetv2240/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 group-title="TV",Vision Dorada
+https://movil.ejeserver.com/live/visiondorada.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 group-title="TV",Oromar TV
+https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
+
+#EXTINF:-1 group-title="Noticias",Telesur
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+
+#EXTINF:-1 group-title="TV",Globo 720
+https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
+
+#EXTINF:-1 group-title="TV",Canal TRO
+https://liveingesta118.cdnmedia.tv/canaltro2live/smil:live.smil/playlist.m3u8
+
+
+#EXTINF:-1 group-title="Peliculas",Movie 1
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4146HQ5qbiH1_oVYxA3JANe7Hs3ErIxykPicCJj3eyoL4h/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 2
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4140PxW4x0yhsIfQXzuxVaD0kQnmpaa696Ed212LBvK0WE/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 3
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414_wDhwOCWmIfL9wJGUMu55cQ9U35Mja9gvwUf32fzUYS/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 4
 https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4145s6cjmBxPajIvKoT1jX_OhXRNC38e_hQj8HCeozTbST/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 5
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt41491LmZ03xC4aWMjq-jcstBgSviHM0TcTXe6DI56ImNFi/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 6
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414yCHBBvRSV3X8sFinwKjPWEssuOqZmLYoKM92lwVjeAG/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 7
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt41491LmZ03xC4aWMjq-jcstBharqnCUzruBUgz2KdT-IxD/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 8
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414_R1ovbbksVUATJSEwklcgCfglbe_k38bMUanGjB1LlA/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 9
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414_R1ovbbksVUATJSEwklcgDetzICOwN97Jy1yzOYdiqX/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 10
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414_R1ovbbksVUATJSEwklcgCCYBtfUHIctqPA3AUAFsnN/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 11
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414wgwXIg7NFpLst0e1kNTLMNKLc9fyNXLU8iGenZ_RUDw/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 12
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414wgwXIg7NFpLst0e1kNTLMOZKGuYzMdaqGqBzD0NZCp_/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 13
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414-pz6GDQfiRm1Ukimz3fbyzRpDF-QlwGU3ZZ2wCzszws/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 14
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4141sY9X8ZJsa9Z8u7u4WgtFb2TpGrJnePac3WEo2diTin/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 15
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414ywnVk6KvNp_upVc8lDmnuSKwuyw7mJaw6D0_s4ebAf6/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 16
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4149y7Bi-GO0Qy4BSHhfOWJqVocET1VIO3FLwWIlTS3OGh/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 17
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414-q8h2tCPmwfTf8mvcjNdN2FKDki11Fsglbh3nQfR51D/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 18
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414-KFSbrHOoGc-K31CZCZQ3nk1rDQOB53GKIZRhLLPv7u/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 19
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt41461g7n0gtC5ajMwkBrz-w_XHD6ZkJtKFjBoT1vrH0Dl7/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 20
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414wMozy9R3L12BER9sw5TmwSSYmOoe0A9h3RChfL8tbty/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 21
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414wYBQuKk57i9Ydmmh3CH-m6TO1Ws9NtoxnVPzSXm_nCV/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 22
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4147KEuCUAQGBsr0beeY-I7suXwHjCuE6JgkK2NAv6LZmv/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 23
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4147KEuCUAQGBsr0beeY-I7ssKlQ4A07PkU3EjIH5OXu5J/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 24
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4149-lNrm-DOdbrnvaJtemdPdJ5WjdVfP6qLMjsR-HBcc6/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 25
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414-OkVr552dnBo-nfKvabXOHUOKeM3PevtY06SoPfxU7r/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 26
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt41435rl2BKuvUpi5p3Rj--2Yr6JJHEUBLav8II7E2Gv5u2/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 27
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt41430BXnasN99W-TGRpOXYbbXiR8CnHCloYvOnUBK_semz/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 28
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4145J-8ZsbQazef5dl2SD5gIpzyjfAM25BgDECHCdsO1FH/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 29
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4145J-8ZsbQazef5dl2SD5gIoUoTYx3927v5I8rvqTNod9/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 30
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4141VaAfKv-RK1UtzbzoLbioX48EqAxbaAa0UZ_G5ec9mU/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 31
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414zwcECHkbmugS5LcFaMvnOByF_ZugfGRhoKM18yKX1-R/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 32
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414zwcECHkbmugS5LcFaMvnOD8apfYmqEzt2Lv2HjCF4YQ/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 33
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414zCihIb2lRdRz8U_yugMsdKRp9vU7pxIzJGWCc2b_c2f/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 34
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414zLsvHqKJG_2Z8ECcd_XsFTSRqyfzIrlwxxQ1SWCovuB/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 35
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt414zAe3-qdLx3n_o-w0HeKIKIXU0qxtvFpPWc30xJA0Oml/ts
+
+#EXTINF:-1 group-title="Peliculas",Movie 36
+https://moviezona593.com:8443/play/A_J2_hbmTnsYWUuwpt4145hJey5gkAGZipbyw4TSolVfz3pA2TN4FeJrPbJUgkXs/ts
